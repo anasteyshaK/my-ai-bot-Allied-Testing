@@ -44,6 +44,10 @@ backups/
 node_modules/
 dist/
 
+# Local infrastructure and separately cloned upstream repositories
+runner/
+langfuse/
+
 # Java
 *.class
 *.jar
